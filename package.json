@@ -1,5 +1,12 @@
 {
-  "name": "altamira-webtolead-proxy",
-  "version": "1.0.0",
-  "type": "module"
+  "name": "altamira-lead-protection-candidate",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@netlify/blobs": "11.1.15"
+  }
 }
